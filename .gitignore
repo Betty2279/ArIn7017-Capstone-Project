@@ -18,3 +18,14 @@ models/**/checkpoint-*/
 *.bin
 *.pt
 *.onnx
+
+data/raw/
+data/processed/amharic_jobs_anonymized.csv
+
+data/raw/
+data/processed/amharic_jobs_anonymized.csv
+models/
+
+data/raw/
+data/processed/amharic_jobs_anonymized.csv
+models/
